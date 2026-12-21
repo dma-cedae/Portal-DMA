@@ -1,4 +1,4 @@
-const CACHE_NAME = "portal-dma-v33";
+const CACHE_NAME = "portal-dma-v34";
 
 const APP_ASSETS = [
   "./",
